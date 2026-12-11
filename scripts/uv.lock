@@ -701,11 +701,11 @@ wheels = [
 
 [[package]]
 name = "packaging"
-version = "26.3"
+version = "26.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz", hash = "sha256:94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79", size = 313412, upload-time = "2026-08-04T18:15:28.737Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz", hash = "sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a", size = 355877, upload-time = "2026-11-23T21:44:11.152Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl", hash = "sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c", size = 129956, upload-time = "2026-08-04T18:15:27.159Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl", hash = "sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2", size = 140049, upload-time = "2026-11-23T21:44:09.531Z" },
 ]
 
 [[package]]
@@ -820,7 +820,7 @@ wheels = [
 
 [[package]]
 name = "synapseclient"
-version = "4.14.0"
+version = "4.15.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "async-lru" },
@@ -843,9 +843,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/dd/d6/b06199f2e1f3d17a2108c22a2c225219e85592a45f1f214c671090807bac/synapseclient-4.14.0.tar.gz", hash = "sha256:a196f0df9c419ab1a18d9add5d355e9e3da991b5c494ddeb405e4600299f6253", size = 839723, upload-time = "2026-09-29T20:53:22.596Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b8/3d/bf755d6af922cfd409df97c06b7b355284aaa6219c8864eb21c58911fa0c/synapseclient-4.15.0.tar.gz", hash = "sha256:7aa2d7652afb1bf508e1fa574799c9af0e74fa816780da4ff488d43616f87b76", size = 841242, upload-time = "2026-11-04T17:10:54.95Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d4/15/3c9b4adf5318f28c633eac83b9eec6de56bd4072e03161be83ebb1f3b5c0/synapseclient-4.14.0-py3-none-any.whl", hash = "sha256:40a3f10af6ed0f3245ff2e30ab352d97eb7745c407e051240b58dbcd27b126c5", size = 936785, upload-time = "2026-09-29T20:53:20.672Z" },
+    { url = "https://files.pythonhosted.org/packages/08/86/3e0d127fac2b54a8b8adb5234696e8cbb73c358a6dcb4c5a9e067075d8ba/synapseclient-4.15.0-py3-none-any.whl", hash = "sha256:b75d05a86451a601896477980dfc88fdc8e64b348988717369249c1968d6c3ae", size = 938473, upload-time = "2026-11-04T17:10:52.619Z" },
 ]
 
 [[package]]
