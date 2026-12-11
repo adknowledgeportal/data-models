@@ -1,5 +1,5 @@
 Attribute,Description,Valid Values,DependsOn,Properties,Required,Parent,DependsOn Component,Source,Validation Rules,columnType,module
-assayTarget,,"ARID1B, ARID3A, ARNT, ASCL1, ASH1L, ASH2L, ATF7, BCL11A, BHLHE40, BHLHE41, BMI1, BRCA1, BRD4, CC2D1A, CHD4, CLOCK, CREB1, CREM, CTCF, DEAF1, DPF2, EED, EGR1, EHMT2, E2F1, EWSR1, EZH2, FOXK2, FOXP1, GABPB1, GATA4, GATAD2A, GATAD2B, GMEB1, H3K27ac, H3K27me3, H3K36me3, H3K4me1, H3K4me3, H3K9ac, H3K9me2, H3K9me3, HCFC1, HNRNPK, IE_V1-V3, IgG, input, KAT2B, KDM4A, KLF16, KLF5, LaminB, MAZ, MEF2A, MEIS2, MITF, NCOA2, NCOR1, NEUROD1, NFIB, NFIC, NONO, NR2F1, NRF1, NR2F2, NR3C1, OLIG2, PKNOX1, Pol2, R-loops, RAD21, RB1, RELB, REST, SATB2, SIN3A, SIN3B, SIRT1, SIX4, SKIL, SMARCA5, SMC3, SON, SOX8, SP1, SP4, SRF, SREBP2, TAF1, TBR1, TCF12, TCF7L2, TDP43, TRIM28, YBX1, YBX3, YY1, ZBTB7B, ZEB1, ZEB2, ZFP91, ZHX1, ZKSCAN1, ZNF143, ZNF207, ZNF24, ZNF318, ZNF384, ZNF407, ZNF592, ZSCAN29",,,False,ManifestColumn,,sage.annotations-experimentalData.assayTarget-0.0.6,,string,demographics
+assayTarget,,"ARID1B, ARID3A, ARNT, ASCL1, ASH1L, ASH2L, ATF7, BCL11A, BHLHE40, BHLHE41, BMI1, BRCA1, BRD4, CC2D1A, CHD4, CLOCK, CREB1, CREM, CTCF, DEAF1, DPF2, EED, EGR1, EHMT2, E2F1, EWSR1, EZH2, FMR1, FOXK2, FOXP1, GABPB1, GATA4, GATAD2A, GATAD2B, GMEB1, H3K27ac, H3K27me3, H3K36me3, H3K4me1, H3K4me3, H3K9ac, H3K9me2, H3K9me3, HCFC1, HNRNPK, IE_V1-V3, IgG, input, KAT2B, KDM4A, KLF16, KLF5, LaminB, m6A, MAZ, MEF2A, MEIS2, MITF, NCOA2, NCOR1, NEUROD1, NFIB, NFIC, NONO, NR2F1, NRF1, NR2F2, NR3C1, OLIG2, PKNOX1, Pol2, R-loops, RAD21, RB1, RELB, REST, SATB2, SIN3A, SIN3B, SIRT1, SIX4, SKIL, SMARCA5, SMC3, SON, SOX8, SP1, SP4, SRF, SREBP2, TAF1, TBR1, TCF12, TCF7L2, TDP43, TRIM28, YBX1, YBX3, YTHDF1, YTHDF2, YTHDF3, YY1, ZBTB7B, ZEB1, ZEB2, ZFP91, ZHX1, ZKSCAN1, ZNF143, ZNF207, ZNF24, ZNF318, ZNF384, ZNF407, ZNF592, ZSCAN29",,,False,ManifestColumn,,sage.annotations-experimentalData.assayTarget-0.0.6,,string,demographics
 ARID1B,,,,,,assayTarget,,,,string,demographics
 ARID3A,,,,,,assayTarget,,,,string,demographics
 ARNT,,,,,,assayTarget,,,,string,demographics
@@ -27,6 +27,7 @@ EGR1,,,,,,assayTarget,,,,string,demographics
 EHMT2,,,,,,assayTarget,,,,string,demographics
 EWSR1,,,,,,assayTarget,,,,string,demographics
 EZH2,,,,,,assayTarget,,,,string,demographics
+FMR1,,,,,,assayTarget,,,,string,demographics
 FOXK2,,,,,,assayTarget,,,,string,demographics
 FOXP1,,,,,,assayTarget,,,,string,demographics
 GABPB1,,,,,,assayTarget,,,,string,demographics
@@ -52,6 +53,7 @@ KDM4A,,,,,,assayTarget,,,,string,demographics
 KLF16,,,,,,assayTarget,,,,string,demographics
 KLF5,,,,,,assayTarget,,,,string,demographics
 LaminB,"A family of class V intermediate filaments that interact with nuclear membrane-associated proteins to form the nuclear lamina. This family of lamins has two members (Lamin-B1 and -B2), are present in all cells and play a role in the disintegration and reformation of the nuclear envelop during mitosis. [ NCI ]",,,,,assayTarget,,http://purl.obolibrary.org/obo/NCIT_C111790,,string,demographics
+m6A,"N6-methyladenosine, the most abundant internal modification of eukaryotic messenger RNA.",,,,,assayTarget,,http://purl.obolibrary.org/obo/CHEBI_21891,,string,demographics
 MAZ,,,,,,assayTarget,,,,string,demographics
 MEF2A,,,,,,assayTarget,,,,string,demographics
 MEIS2,,,,,,assayTarget,,,,string,demographics
@@ -96,6 +98,9 @@ TDP43,,,,,,assayTarget,,,,string,demographics
 TRIM28,,,,,,assayTarget,,,,string,demographics
 YBX1,,,,,,assayTarget,,,,string,demographics
 YBX3,,,,,,assayTarget,,,,string,demographics
+YTHDF1,,,,,,assayTarget,,,,string,demographics
+YTHDF2,,,,,,assayTarget,,,,string,demographics
+YTHDF3,,,,,,assayTarget,,,,string,demographics
 YY1,,,,,,assayTarget,,,,string,demographics
 ZBTB7B,,,,,,assayTarget,,,,string,demographics
 ZEB1,,,,,,assayTarget,,,,string,demographics
