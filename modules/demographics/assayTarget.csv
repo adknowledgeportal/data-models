@@ -27,7 +27,7 @@ EGR1,,,,,,assayTarget,,,,string,demographics
 EHMT2,,,,,,assayTarget,,,,string,demographics
 EWSR1,,,,,,assayTarget,,,,string,demographics
 EZH2,,,,,,assayTarget,,,,string,demographics
-FMR1,,,,,,assayTarget,,https://identifiers.org/hgnc/HGNC:3775,,string,demographics
+FMR1,fragile X messenger ribonucleoprotein 1,,,,,assayTarget,,https://identifiers.org/hgnc/HGNC:3775,,string,demographics
 FOXK2,,,,,,assayTarget,,,,string,demographics
 FOXP1,,,,,,assayTarget,,,,string,demographics
 GABPB1,,,,,,assayTarget,,,,string,demographics
@@ -98,9 +98,9 @@ TDP43,,,,,,assayTarget,,,,string,demographics
 TRIM28,,,,,,assayTarget,,,,string,demographics
 YBX1,,,,,,assayTarget,,,,string,demographics
 YBX3,,,,,,assayTarget,,,,string,demographics
-YTHDF1,,,,,,assayTarget,,https://identifiers.org/hgnc/HGNC:15867,,string,demographics
-YTHDF2,,,,,,assayTarget,,https://identifiers.org/hgnc/HGNC:31675,,string,demographics
-YTHDF3,,,,,,assayTarget,,https://identifiers.org/hgnc/HGNC:26465,,string,demographics
+YTHDF1,YTH N6-methyladenosine RNA binding protein F1,,,,,assayTarget,,https://identifiers.org/hgnc/HGNC:15867,,string,demographics
+YTHDF2,YTH N6-methyladenosine RNA binding protein F2,,,,,assayTarget,,https://identifiers.org/hgnc/HGNC:31675,,string,demographics
+YTHDF3,YTH N6-methyladenosine RNA binding protein F3,,,,,assayTarget,,https://identifiers.org/hgnc/HGNC:26465,,string,demographics
 YY1,,,,,,assayTarget,,,,string,demographics
 ZBTB7B,,,,,,assayTarget,,,,string,demographics
 ZEB1,,,,,,assayTarget,,,,string,demographics
