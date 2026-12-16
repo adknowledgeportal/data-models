@@ -1363,7 +1363,7 @@ visitNum,"NACC clinical visit number associated with the biospecimen, used to al
 visitNumber,"For clinical trials or longitudinal studies, the visit number when the sample was collected",,,,False,ManifestColumn,,sage.annotations-experimentalData.visitNumber-0.0.2,,number,biospecimen,
 waterpH,pH of water fed to the animal,,,,False,ManifestColumn,,sage.annotations-neuro.waterpH-0.0.2,,number,MODEL-AD,
 WBVD,Whole brain vascular disease,"No, Yes, missing or unknown",,,False,ManifestColumn,,sage-annotations-clinical.WBVD-0.0.2,,string,clinical,
-weight,For CLEAR AD. UDSV3 IVP Form B1 Physical Question 2 Numeric integer XXX (pounds). Use 888 for not assessed.,,,,False,ManifestColumn,,sage.annotations-demographics.height-0.0.2,,string,demographics,
+weight,For CLEAR AD. UDSV3 IVP Form B1 Physical Question 2 Numeric integer XXX (pounds). Use 888 for not assessed.,,,,False,ManifestColumn,,https://www.naccdata.org/data-forms-and-documentation/udsv3-forms-and-documentation,,string,demographics,
 whitelistSpatialBarcodeFileLink,Resolvable URL or Synapse ID for the file containing the expected spatial-barcode inclusion list.,,,,False,ManifestColumn,,https://www.10xgenomics.com/support/spatial-gene-expression,,string,spatial,
 WMR,white matter rarefaction,"Absent, Mild, Moderate, Severe, missing or unknown",,,False,ManifestColumn,,sage-annotations-clinical.WMR-0.0.2,,string,clinical,
 WMRCAL,White matter rarefaction (cerebral arteriosclerotic leukoencephalopathy). Simplified version to combine WMR (v10+ of NACC) and ART (LOAD Spanish cohort NACC <=v9 and more),"No, Yes, missing or unknown",,,False,ManifestColumn,,sage-annotations-clinical.WMRCAL-0.0.2,,string,clinical,
