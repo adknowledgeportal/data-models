@@ -909,7 +909,7 @@ tsv,Tabular data represented as tab-separated values in a text file,,,,,fileForm
 txt,Textual format,,,,,fileFormat,,http://edamontology.org/format_2330,,string,file,
 vcf,"Variant Call Format (VCF) for sequence variation (indels, polymorphisms, structural variation)",,,,,fileFormat,,http://edamontology.org/format_3016,,string,file,
 wiggle,Wiggle format (WIG) of a sequence annotation track that consists of a value for each sequence position,,,,,fileFormat,,http://edamontology.org/format_3005,,string,file,
-xenium,Xenium Experiment File,,,,,fileFormat,,https://cf.10xgenomics.com/supp/xenium/xenium_documentation.html,,string,file,
+xenium,Xenium experiment file (experiment.xenium) from 10x Genomics. A small JSON manifest that references the other data files in a Xenium output folder and is opened in Xenium Explorer to view the results.,,,,,fileFormat,,https://cf.10xgenomics.com/supp/xenium/xenium_documentation.html,,string,file,
 xml,eXtensible Markup Language (XML) format.,,,,,fileFormat,,http://edamontology.org/format_2332,,string,file,
 xz,"a high-compression archive format primarily used for compressing single files, offering superior compression efficiency and open-source compatibility.",,,,,fileFormat,,https://products.aspose.com/zip/most-common-archives/what-is-xz/,,string,file,
 yaml,YAML (YAML Ain't Markup Language) format.,,,,,fileFormat,,http://edamontology.org/format_3750,,string,file,
